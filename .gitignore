@@ -1,0 +1,6 @@
+node_modules/
+dist/
+assets/resultados/
+assets/recepcao.jpg
+*.zip
+*.log

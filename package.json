@@ -1,0 +1,24 @@
+{
+  "name": "dra-roberta-andrade",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "build": "npm run typecheck && node build.mjs",
+    "dev": "node build.mjs --serve",
+    "test": "npm run build && node --test tests/smoke.mjs"
+  },
+  "dependencies": {
+    "lucide-react": "^1.94.0",
+    "ogl": "^1.0.11",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "esbuild": "^0.28.2",
+    "playwright-core": "^1.66.1",
+    "typescript": "^7.1.2"
+  }
+}
