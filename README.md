@@ -15,7 +15,7 @@ Para desenvolver com Node.js e npm, execute os comandos na pasta do projeto.
 
 ## Uso das imagens
 
-Publique somente a pasta `dist/`. A autorização de uso no site foi confirmada pelo responsável pelo projeto. As fotos clínicas ficam fora do Git público. O build confere os arquivos locais de `assets/resultados/` com os hashes de `casos-autorizados.json`. Sem esses arquivos, o build omite a seção. Com arquivos divergentes ou incompletos, ele falha. Para atualizar a produção com os casos, use a cópia local completa.
+Publique somente a pasta `dist/`. A autorização de uso no site foi confirmada pelo responsável pelo projeto. O repositório público inclui os nove arquivos selecionados. O build verifica os hashes de `casos-autorizados.json` e copia somente os arquivos listados. Novas fotos nessa pasta continuam ignoradas pelo Git por padrão.
 
 A [ficha de conteúdo](briefing-roberta-andrade.md) registra informações, fontes e decisões de edição. Não há fotos clínicas geradas por IA. As tarjas publicadas pela médica foram preservadas. O retrato em `assets/estetica.webp` vem do [Instagram da médica](https://www.instagram.com/p/DgvfrViGEJz/?img_index=7). Os retratos da médica, os ambientes e os casos são reais.
 

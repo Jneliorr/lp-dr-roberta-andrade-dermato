@@ -4,7 +4,7 @@ Versão preenchida do roteiro de novo cliente. Pesquisa em 21/12/2026.
 
 ## Entrega e identidade
 
-Prévia em português do Brasil na raiz do projeto, com `noindex,nofollow`. Uso autorizado no site para os casos selecionados. Os arquivos clínicos ficam fora do Git público.
+Prévia em português do Brasil na raiz do projeto, com `noindex,nofollow`. Uso autorizado no site para os casos selecionados. Os nove arquivos selecionados estão no repositório público e na distribuição do site.
 
 - **Marca** — Dra. Roberta Andrade, Dermatologia Clínica e Estética. A médica também descreve a abordagem como integrativa no Linktree.
 - **Responsável** — Dra. Roberta Andrade, médica dermatologista, CRM/RJ 52.88771-4, RQE 21124. Assinatura tipográfica “Roberta Andrade”.
