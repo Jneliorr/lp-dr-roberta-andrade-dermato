@@ -29,7 +29,7 @@ if (process.argv.includes('--serve')) {
   console.log('Prévia local em http://127.0.0.1:' + port)
 } else {
   await build(app)
-  // Only the exact approved files may ship. Public Git clones have no clinical media.
+  // Only the exact approved files may ship.
   const approved = JSON.parse(await readFile('casos-autorizados.json', 'utf8'))
   await rm('dist/assets/resultados', { recursive: true, force: true })
   const photos = new Map()
