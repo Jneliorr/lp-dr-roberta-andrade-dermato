@@ -15,7 +15,7 @@ Para desenvolver com Node.js e npm, execute os comandos na pasta do projeto.
 
 ## Uso das imagens
 
-Publique somente a pasta `dist/`. A autorização de uso no site foi confirmada pelo responsável pelo projeto. O repositório público inclui os nove arquivos selecionados. O build verifica os hashes de `casos-autorizados.json` e copia somente os arquivos listados. Novas fotos nessa pasta continuam ignoradas pelo Git por padrão.
+Publique somente a pasta `dist/`. A autorização de uso no site foi confirmada pelo responsável pelo projeto. O repositório público inclui os treze arquivos selecionados. O build verifica os hashes de `casos-autorizados.json` e copia somente os arquivos listados. Novas fotos nessa pasta continuam ignoradas pelo Git por padrão.
 
 A [ficha de conteúdo](briefing-roberta-andrade.md) registra informações, fontes e decisões de edição. Não há fotos clínicas geradas por IA. As tarjas publicadas pela médica foram preservadas. O retrato em `assets/estetica.webp` vem do [Instagram da médica](https://www.instagram.com/p/DgvfrViGEJz/?img_index=7). Os retratos da médica, os ambientes e os casos são reais.
 
@@ -31,4 +31,4 @@ A [ficha de conteúdo](briefing-roberta-andrade.md) registra informações, font
 1. Confirmar com a responsável os textos, o uso das fotos, a adaptação do monograma e a reprodução dos trechos de avaliações. A assinatura é tipográfica.
 2. Confirmar o CEP e os horários de Niterói. Foi usado o CEP da Doctoralia. A disponibilidade é consultada com a equipe.
 3. Com o domínio aprovado, configurar `canonical`, `og:url` e `og:image` em HTTPS absoluto. Remover `noindex,nofollow` somente ao liberar a indexação.
-4. Executar `npm test` e conferir os nove arquivos em `dist/assets/resultados/` antes do deploy manual.
+4. Executar `npm test` e conferir os treze arquivos em `dist/assets/resultados/` antes do deploy manual.

@@ -3,11 +3,20 @@ import { ArrowLeft, ArrowRight, ArrowUpRight, ChevronsLeftRight, Maximize2, X } 
 
 const cases = [
   { id: 1, title: 'Toxina botulínica e preenchimento', post: 'DdFKQIQCZxY',
+    area: 'Dermatologia estética', treatment: 'Toxina botulínica e preenchimento',
     text: 'Acompanhamento de dois procedimentos no mesmo rosto. Observe a região entre as sobrancelhas e os sulcos ao redor da boca.' },
   { id: 2, title: 'Linhas de expressão na testa', post: 'DcPGq7Ajso-',
+    area: 'Dermatologia estética', treatment: 'Toxina botulínica',
     text: 'Neste caso de dermatologia masculina, a publicação mostra a região da testa antes e depois da aplicação de toxina botulínica.' },
   { id: 3, title: 'NCTF e toxina botulínica', post: 'DZI3u1nJtHp',
-    text: 'A publicação da médica apresenta o acompanhamento de um paciente que associou NCTF e toxina botulínica.' }
+    area: 'Dermatologia estética', treatment: 'Toxina botulínica',
+    text: 'A publicação da médica apresenta o acompanhamento de um paciente que associou NCTF e toxina botulínica.' },
+  { id: 5, title: 'Tratamento de melasma em casa', post: 'Deh4izmiTA7',
+    area: 'Dermatologia clínica', treatment: 'Melasma e manchas',
+    text: 'Acompanhamento de uma paciente que optou por iniciar o cuidado do melasma apenas com rotina domiciliar individualizada, sem procedimentos em consultório nessa etapa.' },
+  { id: 6, title: 'Toxina botulínica com naturalidade', post: 'DXcsYdNCWCn',
+    area: 'Dermatologia estética', treatment: 'Toxina botulínica',
+    text: 'Aplicação estratégica de toxina botulínica respeitando a expressão natural. A publicação também mostra outros ângulos da testa, dos pés de galinha e do sorriso.' }
 ]
 const path = (id: number, stage: string) => `assets/resultados/${id}-${stage}.webp`
 
@@ -102,8 +111,8 @@ export function Comparisons() {
             <a className="text-link" target="_blank" rel="noreferrer" href="https://www.instagram.com/p/DdpNJcfiYcw/?img_index=1">Mais sobre toxina em homens <ArrowUpRight size={16} /></a>
           }
         </div>
-        <p id="results-note">A expressão, a luz e o ângulo variam entre as fotos. A médica avalia a causa das linhas e dos sulcos antes de indicar um procedimento. A mudança pode ser menor que a esperada. A toxina pode causar queda da pálpebra e o preenchimento pode provocar inchaço ou hematomas.</p>
-        <button className="button" data-booking data-treatment={item.id === 1 ? item.title : 'Toxina botulínica'} data-area="Dermatologia estética" aria-haspopup="dialog">Agendar avaliação <ArrowUpRight size={18} /></button>
+        <p id="results-note">A expressão, a luz e o ângulo variam entre as fotos. A médica avalia a causa das linhas, dos sulcos e das manchas antes de indicar um tratamento. A resposta varia conforme cada pele e pode ser menor que a esperada. A toxina pode causar queda da pálpebra e o preenchimento pode provocar inchaço ou hematomas.</p>
+        <button className="button" data-booking data-treatment={item.treatment} data-area={item.area} aria-haspopup="dialog">Agendar avaliação <ArrowUpRight size={18} /></button>
       </div>
     </div>
     <div className="wrap clinical-posts">
@@ -111,7 +120,7 @@ export function Comparisons() {
       <div>
         <a href="https://www.instagram.com/p/DbrCpocpbMI/" target="_blank" rel="noreferrer">
           <img src="assets/resultados/4-reel.jpg" alt="Antes e depois da aplicação de toxina na testa" width="360" height="640" loading="lazy" />
-          <span>Linhas de expressão<small>Ver o quarto caso no Instagram</small></span><ArrowUpRight aria-hidden />
+          <span>Linhas de expressão<small>Ver caso em vídeo no Instagram</small></span><ArrowUpRight aria-hidden />
         </a>
         <a href="https://www.instagram.com/p/Dg8YwcoTS4w/" target="_blank" rel="noreferrer">
           <img src="assets/resultados/consulta.webp" alt="Dra. Roberta em consulta online" loading="lazy" /><span>Primeira aplicação de toxina<small>Trecho de uma consulta online</small></span><ArrowUpRight aria-hidden />

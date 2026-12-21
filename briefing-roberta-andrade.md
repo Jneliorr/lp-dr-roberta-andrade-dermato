@@ -4,7 +4,7 @@ Versão preenchida do roteiro de novo cliente. Pesquisa em 21/12/2026.
 
 ## Entrega e identidade
 
-Prévia em português do Brasil na raiz do projeto, com `noindex,nofollow`. Uso autorizado no site para os casos selecionados. Os nove arquivos selecionados estão no repositório público e na distribuição do site.
+Prévia em português do Brasil na raiz do projeto, com `noindex,nofollow`. Uso autorizado no site para os casos selecionados. Os treze arquivos selecionados estão no repositório público e na distribuição do site.
 
 - **Marca** — Dra. Roberta Andrade, Dermatologia Clínica e Estética. A médica também descreve a abordagem como integrativa no Linktree.
 - **Responsável** — Dra. Roberta Andrade, médica dermatologista, CRM/RJ 52.88771-4, RQE 21124. Assinatura tipográfica “Roberta Andrade”.
@@ -61,3 +61,5 @@ Os registros a seguir foram conferidos em 21/12/2026 no Instagram da profissiona
 | [Toxina botulínica para homens](https://www.instagram.com/p/DdpNJcfiYcw/?img_index=1) | O Instagram retornou a legenda sem as fotos. Link complementar no caso 2. |
 | [Primeira aplicação de toxina](https://www.instagram.com/p/Dg8YwcoTS4w/) | Capa e link para trecho da consulta online. |
 | [Fotoage BlueLift](https://www.instagram.com/p/DgyENWzzfmZ/) | Capa e link para atendimento com LED. |
+| [Tratamento de melasma em casa](https://www.instagram.com/p/Deh4izmiTA7/) | Caso feminino de melasma (arquivos `5-antes.webp` e `5-depois.webp`). Recorte das metades da primeira imagem, com tarjas originais preservadas e alinhadas. |
+| [Toxina botulínica com naturalidade](https://www.instagram.com/p/DXcsYdNCWCn/) | Caso feminino de toxina botulínica (arquivos `6-antes.webp` e `6-depois.webp`). Fotos dos slides 2 e 3 do carrossel, com tarjas originais preservadas e alinhadas. |

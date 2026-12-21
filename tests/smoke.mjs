@@ -52,7 +52,7 @@ test('Publicação dos casos autorizados e navegação no comparador', async t =
   }
   const { readdirSync } = await import('node:fs')
   assert.deepEqual(readdirSync('dist/assets/resultados').sort(), [
-    '1-antes.webp','1-depois.webp','2-antes.webp','2-depois.webp','3-antes.webp','3-depois.webp','4-reel.jpg','consulta.webp','led.webp'
+    '1-antes.webp','1-depois.webp','2-antes.webp','2-depois.webp','3-antes.webp','3-depois.webp','4-reel.jpg','5-antes.webp','5-depois.webp','6-antes.webp','6-depois.webp','consulta.webp','led.webp'
   ])
   await page.waitForSelector('.clinical-posts img')
   for (const img of await page.locator('.clinical-posts img').all()) {
@@ -60,7 +60,7 @@ test('Publicação dos casos autorizados e navegação no comparador', async t =
     await page.waitForFunction(el => el.naturalWidth > 0, await img.elementHandle(), {timeout: 3000})
   }
   assert.equal(await page.locator('.clinical-posts a').count(), 3)
-  assert.equal(await page.locator('.case-thumb').count(), 3)
+  assert.equal(await page.locator('.case-thumb').count(), 5)
   const slider = page.getByRole('slider')
   await slider.press('Home')
   assert.equal(await slider.inputValue(), '0')
