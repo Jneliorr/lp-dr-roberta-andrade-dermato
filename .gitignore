@@ -4,3 +4,6 @@ assets/resultados/
 assets/recepcao.jpg
 *.zip
 *.log
+
+# Local Netlify folder
+.netlify
