@@ -30,7 +30,7 @@ A marca pública serviu de referência para o monograma vetorial, a flor geomét
 | --- | --- | --- |
 | hero-640.jpg e hero-960.jpg | Retrato de destaque | Foto do perfil do Instagram, versão quadrada de 1080 px encontrada no Linktree |
 | sobre.jpg | Médica à mesa | Google Maps de São Gonçalo |
-| estetica.webp | Foto editorial da seção de procedimentos | Imagem ilustrativa gerada por IA, sem vínculo com pacientes |
+| estetica.webp | Retrato da médica na seção de procedimentos | [Instagram da Dra. Roberta, foto 7 do carrossel](https://www.instagram.com/p/DgvfrViGEJz/?img_index=7) |
 | galeria/recepcao.webp | Recepção de São Gonçalo | Linktree, link da unidade |
 | niteroi.jpg | Recepção de Icaraí | Linktree, link da unidade |
 | sao-goncalo.jpg | Sala de atendimento | Google Maps de São Gonçalo |

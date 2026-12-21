@@ -17,7 +17,7 @@ Para desenvolver com Node.js e npm, execute os comandos na pasta do projeto.
 
 **Não publique a raiz do projeto nem o ZIP de prévia local.** A pasta `assets/resultados/` inclui pares de fotos de pacientes apenas para revisão local. Está excluída do Git e da distribuição. O componente também verifica a origem da página antes de carregar as fotos e confirma a proporção dos pares. Os arquivos de imagem precisam permanecer fora da hospedagem até autorização formal para uso no site. A restrição no navegador por si só não protege arquivos enviados a um servidor.
 
-A [ficha de conteúdo](briefing-roberta-andrade.md) registra informações, fontes e decisões de edição. Não há fotos clínicas geradas por IA. As tarjas publicadas pela médica foram preservadas. A fotografia editorial de perfil em `assets/estetica.webp` é uma ilustração gerada com IA para a seção de tratamentos. Os retratos da médica, os ambientes e os casos são reais.
+A [ficha de conteúdo](briefing-roberta-andrade.md) registra informações, fontes e decisões de edição. Não há fotos clínicas geradas por IA. As tarjas publicadas pela médica foram preservadas. O retrato em `assets/estetica.webp` vem do [Instagram da médica](https://www.instagram.com/p/DgvfrViGEJz/?img_index=7). Os retratos da médica, os ambientes e os casos são reais.
 
 ## Componentes
 
