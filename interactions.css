@@ -184,3 +184,17 @@ dialog::backdrop { background: rgb(43 28 38 / 40%); backdrop-filter: blur(4px); 
   .photo-arc { height: calc(var(--card-width) * 1.32); }
   .gallery-controls { padding-top: 12px; }
 }
+
+.clinical-posts { max-width: 1060px; margin-top: clamp(40px,6vw,76px); }
+.clinical-posts h3 { font: 400 clamp(1.6rem,3vw,2.2rem)/1.2 var(--serif); margin-bottom: 22px; }
+.clinical-posts > div { display: grid; grid-template-columns: repeat(3, 1fr); gap: 28px; }
+.clinical-posts a { display: grid; grid-template-columns: 1fr auto; align-items: center; gap: 14px; color: var(--plum); font-weight: 600; }
+.clinical-posts img { grid-column: 1 / -1; width: 100%; height: auto; aspect-ratio: 1.55; object-fit: cover; object-position: center 32%; border-radius: 5px; }
+.clinical-posts a:first-child img { object-position: center 50%; }
+.clinical-posts svg { width: 18px; }
+.clinical-posts small { display: block; font-size: .85rem; font-weight: 400; margin-top: 5px; }
+.clinical-posts a:hover span { text-decoration: underline; text-underline-offset: 4px; }
+@media(max-width: 760px) {
+  .clinical-posts > div { grid-template-columns: 1fr; }
+  .clinical-posts { max-width: 490px; }
+}

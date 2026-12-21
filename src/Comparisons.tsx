@@ -1,5 +1,5 @@
 import { useEffect, useState, useRef } from 'react'
-import { ArrowLeft, ArrowRight, ArrowUpRight, ChevronsLeftRight, Play, Maximize2, X } from 'lucide-react'
+import { ArrowLeft, ArrowRight, ArrowUpRight, ChevronsLeftRight, Maximize2, X } from 'lucide-react'
 
 const cases = [
   { id: 1, title: 'Toxina botulínica e preenchimento', post: 'DdFKQIQCZxY',
@@ -98,12 +98,27 @@ export function Comparisons() {
         </div>
         <div className="case-links">
           <a className="text-link" target="_blank" rel="noreferrer" href={'https://www.instagram.com/p/' + item.post + '/'}>Publicação original <ArrowUpRight size={16} /></a>
-          {item.id === 2
-            ? <a className="text-link" target="_blank" rel="noreferrer" href="https://www.instagram.com/p/DdpNJcfiYcw/?img_index=1">Mais sobre toxina em homens <ArrowUpRight size={16} /></a>
-            : <a className="text-link" target="_blank" rel="noreferrer" href="https://www.instagram.com/p/DbrCpocpbMI/"><Play size={15} /> Outro caso em vídeo</a>}
+          {item.id === 2 &&
+            <a className="text-link" target="_blank" rel="noreferrer" href="https://www.instagram.com/p/DdpNJcfiYcw/?img_index=1">Mais sobre toxina em homens <ArrowUpRight size={16} /></a>
+          }
         </div>
-        <p id="results-note">Os resultados variam de pessoa para pessoa. Expressão, luz e posição também podem mudar a aparência nas fotos. A indicação depende de avaliação médica.</p>
-        <button className="button" data-booking data-area="Dermatologia estética" aria-haspopup="dialog">Agendar avaliação <ArrowUpRight size={18} /></button>
+        <p id="results-note">A expressão, a luz e o ângulo variam entre as fotos. A médica avalia a causa das linhas e dos sulcos antes de indicar um procedimento. A mudança pode ser menor que a esperada. A toxina pode causar queda da pálpebra e o preenchimento pode provocar inchaço ou hematomas.</p>
+        <button className="button" data-booking data-treatment={item.id === 1 ? item.title : 'Toxina botulínica'} data-area="Dermatologia estética" aria-haspopup="dialog">Agendar avaliação <ArrowUpRight size={18} /></button>
+      </div>
+    </div>
+    <div className="wrap clinical-posts">
+      <h3>Na consulta com a Dra. Roberta</h3>
+      <div>
+        <a href="https://www.instagram.com/p/DbrCpocpbMI/" target="_blank" rel="noreferrer">
+          <img src="assets/resultados/4-reel.jpg" alt="Antes e depois da aplicação de toxina na testa" width="360" height="640" loading="lazy" />
+          <span>Linhas de expressão<small>Ver o quarto caso no Instagram</small></span><ArrowUpRight aria-hidden />
+        </a>
+        <a href="https://www.instagram.com/p/Dg8YwcoTS4w/" target="_blank" rel="noreferrer">
+          <img src="assets/resultados/consulta.webp" alt="Dra. Roberta em consulta online" loading="lazy" /><span>Primeira aplicação de toxina<small>Trecho de uma consulta online</small></span><ArrowUpRight aria-hidden />
+        </a>
+        <a href="https://www.instagram.com/p/DgyENWzzfmZ/" target="_blank" rel="noreferrer">
+          <img src="assets/resultados/led.webp" alt="Dra. Roberta durante uma sessão de LED" loading="lazy" /><span>Cuidados com a pele<small>Atendimento com LED Fotoage BlueLift</small></span><ArrowUpRight aria-hidden />
+        </a>
       </div>
     </div>
   </section>

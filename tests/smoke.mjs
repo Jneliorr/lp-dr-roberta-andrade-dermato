@@ -42,15 +42,25 @@ test('Sem transbordamento, sem Linktree e sem WebGL em movimento reduzido', asyn
   assert(!paths.includes('/assets/ogl.mjs'))
 })
 
-test('Comparações apenas na prévia local com pares disponíveis', async t => {
-  assert(!existsSync('dist/assets/resultados'))
-  for (const [host, dir] of [['public.test', '.'], ['localhost', 'dist']]) {
-    const { page, paths } = await preview(t, host, dir)
+test('Publicação dos casos autorizados e navegação no comparador', async t => {
+  const { page, paths } = await preview(t, 'public.test', 'dist')
+  if (!existsSync('assets/resultados/1-antes.webp')) {
+    assert(!existsSync('dist/assets/resultados'))
     assert.equal(await page.locator('#resultados').count(), 0)
     assert(!paths.some(url => url.includes('/resultados/')))
+    return
   }
-  if (!existsSync('assets/resultados/1-antes.webp')) return
-  const { page } = await preview(t)
+  const { readdirSync } = await import('node:fs')
+  assert.deepEqual(readdirSync('dist/assets/resultados').sort(), [
+    '1-antes.webp','1-depois.webp','2-antes.webp','2-depois.webp','3-antes.webp','3-depois.webp','4-reel.jpg','consulta.webp','led.webp'
+  ])
+  await page.waitForSelector('.clinical-posts img')
+  for (const img of await page.locator('.clinical-posts img').all()) {
+    await img.scrollIntoViewIfNeeded()
+    await page.waitForFunction(el => el.naturalWidth > 0, await img.elementHandle(), {timeout: 3000})
+  }
+  assert.equal(await page.locator('.clinical-posts a').count(), 3)
+  assert.equal(await page.locator('.case-thumb').count(), 3)
   const slider = page.getByRole('slider')
   await slider.press('Home')
   assert.equal(await slider.inputValue(), '0')

@@ -4,7 +4,7 @@ Versão preenchida do roteiro de novo cliente. Pesquisa em 21/12/2026.
 
 ## Entrega e identidade
 
-Prévia em português do Brasil na raiz do projeto, com `noindex,nofollow`. A comparação de pacientes está restrita à prévia local. A distribuição não inclui esses arquivos.
+Prévia em português do Brasil na raiz do projeto, com `noindex,nofollow`. Uso autorizado no site para os casos selecionados. Os arquivos clínicos ficam fora do Git público.
 
 - **Marca** — Dra. Roberta Andrade, Dermatologia Clínica e Estética. A médica também descreve a abordagem como integrativa no Linktree.
 - **Responsável** — Dra. Roberta Andrade, médica dermatologista, CRM/RJ 52.88771-4, RQE 21124. Assinatura tipográfica “Roberta Andrade”.
@@ -52,10 +52,12 @@ A galeria pública tem sete fotos da médica e dos ambientes, obtidas nos perfis
 
 Os registros a seguir foram conferidos em 21/12/2026 no Instagram da profissional. Os pares foram separados por recorte, mantendo a ordem, as cores e as tarjas das publicações. A iluminação, o ângulo e a expressão variam.
 
-| Fonte | Uso na prévia local |
+| Fonte | Uso no site |
 | --- | --- |
 | [Dois procedimentos](https://www.instagram.com/p/DdFKQIQCZxY/?img_index=1) | Caso 1. Metades da primeira imagem, identificadas na publicação como antes e depois. |
 | [Toxina botulínica em paciente masculino](https://www.instagram.com/p/DcPGq7Ajso-/?img_index=1) | Caso 2. Metades da primeira imagem. As imagens ilustrativas de outras pessoas foram descartadas. |
 | [NCTF e toxina botulínica](https://www.instagram.com/p/DZI3u1nJtHp/) | Caso 3. Par inferior da capa, com expressões mais próximas que as do par superior. |
-| [Reel sobre toxina botulínica](https://www.instagram.com/p/DbrCpocpbMI/) | A capa de baixa resolução tem um botão de reprodução sobre os rostos. Link para o vídeo original. |
+| [Reel sobre toxina botulínica](https://www.instagram.com/p/DbrCpocpbMI/) | Caso 4. Capa com link para o vídeo original. |
 | [Toxina botulínica para homens](https://www.instagram.com/p/DdpNJcfiYcw/?img_index=1) | O Instagram retornou a legenda sem as fotos. Link complementar no caso 2. |
+| [Primeira aplicação de toxina](https://www.instagram.com/p/Dg8YwcoTS4w/) | Capa e link para trecho da consulta online. |
+| [Fotoage BlueLift](https://www.instagram.com/p/DgyENWzzfmZ/) | Capa e link para atendimento com LED. |
